@@ -1,0 +1,23 @@
+.page-shell {
+  padding: 1.5rem 0 2rem;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.info-card {
+  padding: 1.2rem;
+  border-radius: 20px;
+  background: white;
+  box-shadow: 0 12px 32px rgba(13, 27, 42, 0.06);
+}
+
+@media (max-width: 768px) {
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+}
